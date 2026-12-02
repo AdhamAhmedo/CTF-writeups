@@ -12,7 +12,6 @@ Documenting how I solved each lab and challenge - every entry below links to my 
 
 - [LetsDefend](#letsdefend)
 - [TryHackMe](#tryhackme)
-- [CyberDefenders](#cyberdefenders)
 
 ---
 
@@ -36,17 +35,6 @@ Documenting how I solved each lab and challenge - every entry below links to my 
 
 ---
 
-### CyberDefenders
-
-**Progress:** 🟢 Easy `0` &nbsp;|&nbsp; 🟡 Medium `0` &nbsp;|&nbsp; 🔴 Hard `0` &nbsp;|&nbsp; **Total:** `0`
-
-| Challenge | Type | Difficulty | Writeup | Challenge Link |
-|---|---|---|---|---|
-| _Example Challenge_ | Network — Packet Analysis | 🟡 Medium | [PDF]() | [CyberDefenders]() |
-
-
----
-
 ### 📁 Folder Structure
 
 ```
@@ -55,8 +43,7 @@ CTF-writeups/
 └── Writeups/
     ├── tryhackme/
     │   └── example-room.pdf
-    ├── letsdefend/
-    |   └── example-Event.pdf
-    └── cyberdefenders/
-        └── example-challenge.pdf
+    └── letsdefend/
+        └── example-Event.pdf
+
 ```
